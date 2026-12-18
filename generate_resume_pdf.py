@@ -245,7 +245,7 @@ def generate_resume(output_path=None):
         phone_i = globe_i = mail_i = li_i = gh_i = ''
 
     contact_parts = [
-        f'{phone_i}&nbsp;<a href="tel:9353339382"><font color="{LINK_BLUE}">9353339382</font></a>',
+        f'{phone_i}&nbsp;<a href="tel:8884793633"><font color="{LINK_BLUE}">8884793633</font></a>',
         f'{globe_i}&nbsp;<a href="https://snehachavan-portfolio.vercel.app/"><font color="{LINK_BLUE}">Portfolio</font></a>',
         f'{mail_i}&nbsp;<a href="mailto:snehachavan0923@gmail.com"><font color="{LINK_BLUE}">Email</font></a>',
         f'{li_i}&nbsp;<a href="https://www.linkedin.com/in/snehachavan29/"><font color="{LINK_BLUE}">LinkedIn</font></a>',
